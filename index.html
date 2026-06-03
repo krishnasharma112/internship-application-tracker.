@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global Service Finder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background-orb orb-one"></div>
+  <div class="background-orb orb-two"></div>
+  <div class="background-orb orb-three"></div>
+
+  <header class="hero">
+    <nav class="navbar">
+      <div class="brand">
+        <span class="brand-icon">◆</span>
+        <span>Global Service Finder</span>
+      </div>
+      <a href="#services" class="nav-btn">Explore Directory</a>
+    </nav>
+
+    <section class="hero-grid">
+      <div class="hero-content">
+        <p class="eyebrow">Professional Service Intelligence Directory</p>
+        <h1>Find global organizations and understand their service model.</h1>
+        <p class="subtitle">
+          A clean R&D website for comparing popular platforms by what they provide,
+          target users, search flow, revenue model, and competitors.
+        </p>
+
+        <div class="search-box">
+          <span>⌕</span>
+          <input type="text" id="searchInput" placeholder="Search organization or service e.g. YouTube, Uber, Food delivery" />
+          <button id="clearBtn">Clear</button>
+        </div>
+      </div>
+
+      <aside class="insight-panel">
+        <p class="panel-label">Directory Snapshot</p>
+        <div class="panel-stat">
+          <strong id="totalCount">50</strong>
+          <span>Organizations</span>
+        </div>
+        <div class="panel-line"></div>
+        <div class="mini-stats">
+          <div><strong>5</strong><span>Core fields</span></div>
+          <div><strong>Live</strong><span>Website links</span></div>
+        </div>
+      </aside>
+    </section>
+  </header>
+
+  <main>
+    <section class="section-title" id="services">
+      <p>Organization Directory</p>
+      <h2>Browse service providers</h2>
+    </section>
+
+    <section class="cards" id="cardsContainer"></section>
+  </main>
+
+  <div class="modal" id="serviceModal">
+    <div class="modal-card">
+      <button class="close-btn" id="closeModal" aria-label="Close service details">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Global Service Finder • Interview Task Demo • Updated Professional Version</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
